@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #fdf6e3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  width: 700px;
+  min-height: 420px;
+  background: white;
+  display: flex;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+/* Left Yellow Section */
+.left {
+  width: 50%;
+  background: #FFC107;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left img {
+  width: 70%;
+}
+
+/* Right Form Section */
+.right {
+  width: 50%;
+  padding: 40px;
+}
+
+.right h2 {
+  margin-bottom: 10px;
+}
+
+.right p {
+  color: gray;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #FFC107;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e0a800;
+}
+
+.logout-btn{
+  width: 89px;
+  border: none;
+}
+
+.link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link a {
+  color: #FFC107;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* iPhone 14 Pro Max Responsive */
+@media only screen and (max-width: 430px) {
+
+  body {
+    height: auto;
+    padding: 20px;
+  }
+
+  .container {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    border-radius: 12px;
+  }
+
+  .left {
+    width: 100%;
+    height: 180px;
+  }
+
+  .left img {
+    width: 45%;
+  }
+
+  .right {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .right h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .right p {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  input {
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  .link {
+    text-align: center;
+  }
+}
+
+/* for signup button */
+/* iPhone 14 Pro Max (430px) */
+@media (max-width: 430px) {
+
+  body {
+    height: auto;
+    padding: 16px;
+  }
+
+  .container {
+    width: 100%;
+    min-height: auto;
+    flex-direction: column;
+    border-radius: 14px;
+    padding: 33px;
+    margin: 33px;
+    margin-top: 163px;
+    
+  }
+
+  .left {
+    width: 100%;
+    height: 160px;
+  }
+
+  .left img {
+    width: 42%;
+  }
+
+  .right {
+    width: 100%;
+    padding: 22px;
+  }
+
+  .right h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .right p {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  input {
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  .link {
+    text-align: center;
+    font-size: 14px;
+  }
+}
